@@ -1,6 +1,10 @@
 # Documentos Obligatorios para Certificación
 
-En esta carpeta se encuentran los documentos exigidos por la **ISO/IEC 27001:2022**.
+En esta carpeta se encuentran los documentos exigidos por la **ISO/IEC 27001:2022**. 
+
+> **Nota :** En caso de dudas con lo referente a la organización auditada. consulta primero el documento SGSI-DOC-16 Manual de Identidad.
+
+## Tabla maestra de documentos
 
 | Código | Documento | Cláusula ISO 27001:2022 |
 | :--- | :--- | :--- |

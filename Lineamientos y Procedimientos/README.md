@@ -2,7 +2,7 @@
 
 Esta carpeta reúne los lineamientos operativos, planes de continuidad y procedimientos técnicos que estandarizan la ejecución de los controles del Anexo A de **ISO/IEC 27001:2022**
 
-> **Nota :** Las evidencias marcadas con formato PDF pueden consultarse directamente en esta carpeta. Los registros marcados como Referencia forman parte del marco operativo del SGSI y se mantienen inventariados en esta tabla maestra para preservar la trazabilidad documental.
+> **Nota :** Los documentos identificados con formato PDF pueden consultarse directamente en esta carpeta. Los documentos marcados como Referencia forman parte del marco operativo del SGSI y se mantienen inventariados en esta tabla maestra para preservar la trazabilidad documental.
 
 | Código | Documento | Control | Formato | Descripción |
 | :--- | :--- | :--- | :--- | :--- |

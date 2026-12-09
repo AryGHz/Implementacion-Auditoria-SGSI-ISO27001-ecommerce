@@ -84,7 +84,7 @@ El proyecto integra un total de 48 documentos redactados y evidencias, organizad
 * **`Evidencias`:** Registros operativos que sustentan el cumplimiento real de la Declaración de Aplicabilidad, como reportes periódicos, capturas técnicas, informes de pentesting, contratos y acuerdos firmados.
 * **`Regulatorios`:** Marco legal y contractual aplicable a la organización, incluyendo la matriz de requisitos legales, contratos, avisos de privacidad y acuerdos de confidencialidad.
 
-> **Nota de navegación:** Dentro de cada carpeta encontrarás una **tabla maestra de documentos** con el índice, tipo de documento y una breve descripción de su contenido.
+Dentro de cada carpeta encontrarás un archivo **README**, dentro del cual se encuentra la tabla mastra de documentos, con el índice, tipo de documento, controles del Anexo A o cláusulas aplicables y una breve descripción de su contenido.
 
 ---
 

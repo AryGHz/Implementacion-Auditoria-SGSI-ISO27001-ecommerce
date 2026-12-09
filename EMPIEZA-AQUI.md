@@ -1,6 +1,6 @@
 # Guía de Lectura del Repositorio
 
-Toda la documentación de este proyecto se encuentra en formato PDF para facilitar su consulta directa desde GitHub o cualquier dispositivo.
+Toda la documentación de este proyecto se encuentra en formato PDF para facilitar su consulta directa desde GitHub. Cada archivo puede descargarse de forma individual.
 
 ---
 
